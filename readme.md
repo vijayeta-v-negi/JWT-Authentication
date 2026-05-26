@@ -18,5 +18,5 @@ A Node.js REST API implementing user authentication with JWT Bearer tokens.
    ```bash
    npm install
 
-## POSTMAN Docs
-  Please refer to JWT Auth.postman_collection.json in the repository
+## POSTMAN Documentation
+https://documenter.getpostman.com/view/2882912/2sBXwmQCqo
